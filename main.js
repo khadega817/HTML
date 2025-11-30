@@ -95,6 +95,3 @@ console .log (totalSalaryCompany);
 
 
 
-const sentence = "Hi My Name is Khadija and I am 21 years old i work as Software Engineer My salary is 5000$ I live in Cairo and I am a manager true my skills is 3."
-
-console .log (sentence )
